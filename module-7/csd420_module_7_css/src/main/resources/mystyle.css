@@ -1,0 +1,39 @@
+
+/*
+ * Author: William Judd II
+ * Date: November 29, 2026
+ * Course: CSD420 Advanced Java Programming
+ * Assignment: Module 7.2
+ * Description: External CSS stylesheet used to
+ * control the appearance of JavaFX circles.
+ */
+
+/* Set the application background to white. */
+.root {
+    -fx-background-color: white;
+}
+
+/* Shared style for circles. */
+.plaincircle {
+    -fx-fill: white;
+    -fx-stroke: black;
+    -fx-stroke-width: 1;
+}
+
+/* Rectangular border surrounding the first circle. */
+.circleborder {
+    -fx-border-color: black;
+    -fx-border-width: 4;
+}
+
+/* Override the default fill for the red circle. */
+#redcircle {
+    -fx-fill: red;
+    -fx-stroke: transparent;
+}
+
+/* Override the default fill for the green circle. */
+#greencircle {
+    -fx-fill: green;
+    -fx-stroke: transparent;
+}
